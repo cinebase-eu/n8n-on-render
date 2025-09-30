@@ -1,0 +1,9 @@
+FROM n8nio/n8n:latest
+
+# Render nastaví port automaticky
+ENV N8N_PORT=$PORT
+ENV N8N_PROTOCOL=https
+ENV N8N_HOST=0.0.0.0
+ENV WEBHOOK_URL=${RENDER_EXTERNAL_URL}
+
+EXPOSE 5678
